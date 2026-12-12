@@ -1,16 +1,21 @@
-## Hi there 👋
+# Aishwarya Nair
+Data Analyst | SQL · Power BI · Python
 
-<!--
-**nairaishwarya7215-DA/nairaishwarya7215-DA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst with almost 2 years of experience at a retail marketing firm, specialising in retail analytics and dashboard development. I hold a Computer Engineering degree and an MBA in Data Science & Analytics. This profile showcases my portfolio projects for recruiters.
 
-Here are some ideas to get you started:
+## Tech Stack
+SQL (MySQL), Power BI, Tableau, Python (Pandas, NumPy), Excel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | Tools | What it shows |
+|---|---|---|
+| [Loan Default Risk Dashboard with AI Insights](https://github.com/USERNAME/Loan-Default-Risk-AI-Insights) | MySQL, Power BI, Python, Claude API | Which loan applicant groups default the most, with AI-written insights |
+| [HR Attrition Analysis](https://github.com/USERNAME/HR-REPO-NAME) | Excel, Power BI | Why employees leave and which groups are most at risk |
+| [IKEA Gifting Customer Analytics](https://github.com/USERNAME/IKEA-REPO-NAME) | Excel, Power Query, Python, Power BI | Revenue trends, customer churn and RFM segments |
+
+## Contact
+[LinkedIn](linkedin.com/in/aishwaryanair16/) | nairaishwarya1609@gmail.com 
+
+---
+© 2026 Aishwarya Nair. Shared for portfolio viewing only; please do not reuse without permission.
