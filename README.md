@@ -10,9 +10,9 @@ SQL (MySQL), Power BI, Tableau, Python (Pandas, NumPy), Excel
 
 | Project | Tools | What it shows |
 |---|---|---|
-| [Loan Default Risk Dashboard with AI Insights](https://github.com/USERNAME/Loan-Default-Risk-AI-Insights) | MySQL, Power BI, Python, Claude API | Which loan applicant groups default the most, with AI-written insights |
-| [HR Attrition Analysis](https://github.com/USERNAME/HR-REPO-NAME) | Excel, Power BI | Why employees leave and which groups are most at risk |
-| [IKEA Gifting Customer Analytics](https://github.com/USERNAME/IKEA-REPO-NAME) | Excel, Power Query, Python, Power BI | Revenue trends, customer churn and RFM segments |
+| [Loan Default Risk Dashboard with AI Insights](https://github.com/nairaishwarya7215-DA/Loan-Default-Risk-AI-Insights) | MySQL, Power BI, Python, Claude API | Which loan applicant groups default the most, with AI-written insights |
+| [HR Attrition Analysis](https://github.com/nairaishwarya7215-DA/HR-Attrition-Analysis) | Excel, Power BI | Why employees leave and which groups are most at risk |
+| [RFM Customer Analytics](https://github.com/nairaishwarya7215-DA/RFM-Analytics) | Excel, Power Query, Python, Power BI | Revenue trends, customer churn and RFM segments |
 
 ## Contact
 [LinkedIn](linkedin.com/in/aishwaryanair16/) | nairaishwarya1609@gmail.com 
