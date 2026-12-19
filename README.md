@@ -1,7 +1,7 @@
 # Aishwarya Nair
 Data Analyst | SQL · Power BI · Python
 
-Data Analyst with almost 2 years of experience at a retail marketing firm, specialising in retail analytics and dashboard development. I hold a Computer Engineering degree and an MBA in Data Science & Analytics. This profile showcases my portfolio projects for recruiters.
+Data Analyst with 2 years of experience at a retail marketing firm, specialising in retail analytics and dashboard development. I hold a Computer Engineering degree and an MBA in Data Science & Analytics. This profile showcases my portfolio projects for recruiters.
 
 ## Tech Stack
 SQL (MySQL), Power BI, Tableau, Python (Pandas, NumPy), Excel
